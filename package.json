@@ -1,5 +1,25 @@
 {
+  "name": "gestor-eleitoral-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:ghpages": "vite build --mode ghpages && node scripts/gh-pages-404.cjs",
+    "preview": "vite preview",
+    "preview:ghpages": "vite preview --mode ghpages"
+  },
   "dependencies": {
-    "gh-pages": "^6.3.0"
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.28.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.3"
   }
 }

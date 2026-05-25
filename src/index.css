@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    margin: 0;
+    font-family: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    @apply bg-platinum-100 text-slate-800;
+  }
+
+  #root {
+    min-height: 100vh;
+  }
+}
+
+@layer components {
+  .gov-card {
+    @apply bg-white border border-slate-200 rounded-md shadow-executive;
+  }
+
+  .gov-input {
+    @apply w-full px-3 py-2.5 text-sm border border-slate-300 rounded-md bg-white
+      text-slate-900 placeholder:text-slate-400
+      focus:outline-none focus:ring-1 focus:ring-navy-700 focus:border-navy-700
+      disabled:bg-platinum-100 disabled:cursor-not-allowed transition-colors;
+  }
+
+  .gov-btn-primary {
+    @apply w-full px-4 py-2.5 text-sm font-semibold text-white bg-navy-900
+      border border-navy-950 rounded-md
+      hover:bg-navy-800 disabled:bg-slate-400 disabled:cursor-not-allowed
+      transition-colors;
+  }
+
+  .gov-btn-secondary {
+    @apply px-3 py-1.5 text-xs font-medium text-navy-800 bg-white border border-slate-300
+      rounded-md hover:bg-platinum-50 transition-colors;
+  }
+
+  .gov-table {
+    @apply w-full text-sm text-left border-collapse;
+  }
+
+  .gov-table thead {
+    @apply bg-slate-50 border-b border-slate-200;
+  }
+
+  .gov-table th {
+    @apply px-4 py-3 text-xs font-semibold uppercase tracking-wider text-slate-600;
+  }
+
+  .gov-table td {
+    @apply px-4 py-3 border-b border-slate-100 text-slate-800;
+  }
+
+  .gov-table tbody tr:nth-child(even) {
+    @apply bg-platinum-50;
+  }
+
+  .gov-table tbody tr:hover {
+    @apply bg-slate-50;
+  }
+
+  .gov-section-title {
+    @apply text-xs font-semibold uppercase tracking-widest text-slate-500;
+  }
+
+  .gov-page-header h1 {
+    @apply text-2xl font-semibold text-slate-900 tracking-tight;
+  }
+
+  .gov-page-header p {
+    @apply text-sm text-slate-500 mt-1;
+  }
+
+  .gov-kpi-grid {
+    @apply grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-4;
+  }
+
+  .gov-divider {
+    @apply border-t border-slate-200 my-6;
+  }
+
+  .gov-surface {
+    @apply bg-white border border-slate-200 rounded-md;
+  }
+}
